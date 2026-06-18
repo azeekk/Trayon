@@ -1,28 +1,19 @@
 
-import Header from "./Components/Header"
-import Hero from "./Components/Hero"
-import Categories from "./Components/Categories"
-import Featured from "./Components/Featured"
-import NewArrivals from "./Components/NewArrivals"
-import Why from "./Components/Why"
-import Testimonials from "./Components/Testimonials"
-import Newsletter from "./Components/Newsletter"
-import Footer from "./Components/Footer"
+import React from 'react'
+import Home from './Pages/Home'
+import Login from './Pages/Login'
+import {BrowserRouter, Routes, Route} from 'react-router-dom'
 
 function App() {
 
   return (
-    <>
-    <Header />
-    <Hero />
-    <Categories />
-    <Featured />
-    <NewArrivals />
-    <Why />
-    <Testimonials />
-    <Newsletter />
-    <Footer /> 
-    </>
+    <BrowserRouter>
+    <Routes>
+      <Route path="/trayon" element={<Home />} />
+      <Route path="/trayon/login" element={<Login />} />
+    </Routes>
+    </BrowserRouter>
+    
   )
 }
 

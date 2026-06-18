@@ -1,4 +1,5 @@
 import React from 'react'
+import { Router } from 'react-router-dom'
 
 const Header = () => {
   return (
@@ -43,9 +44,11 @@ const Header = () => {
 
     {/* Actions */}
     <div className="flex items-center gap-4">
+      <a href="/trayon/login">
       <button className="hidden md:block border border-black px-4 py-2 rounded-lg hover:bg-black hover:text-white transition">
         Login
       </button>
+      </a>
 
       <button className="bg-black text-white px-5 py-2 rounded-lg hover:bg-gray-800 transition">
         Cart (0)
